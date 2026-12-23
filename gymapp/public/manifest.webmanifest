@@ -1,0 +1,11 @@
+{
+  "name": "Espacio Marea",
+  "short_name": "Marea",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1da88f",
+  "icons": [
+    { "src": "/logo.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+  ]
+}
